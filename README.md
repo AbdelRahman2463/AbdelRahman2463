@@ -37,13 +37,13 @@ Hochschule Bonn-Rhein-Sieg (H-BRS)
 - Internship at IDCentriq (Jordan)
 - Data Entry / Office Assistant (Part-Time) at mode service b.v. & co. ko (Bonn, Germany)
 
-🚀 A few things I've built
+## 🚀 A few things I've built
 
 🔩 Mini-CNC Machines — main project during my embedded systems internship; involved designing, building, and programming the machines from scratch
 🕶️ AI Translator Glasses — real-time speech recognition and translation using Raspberry Pi + Python, ~90% accuracy
 🗞️ Fake News Detector — logistic regression model with ~98% accuracy on 46,000+ articles
 🌡️ IoT Sensor System — ESP32 + DHT11 for live temperature and humidity monitoring
----
+
 
 ## 📫 Contact
 
