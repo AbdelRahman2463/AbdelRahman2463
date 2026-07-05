@@ -1,6 +1,6 @@
 # Hi, I'm Abdel Rahman 👋
 
-## 👨‍💻 Computer Engineering Graduate
+## Computer Engineering Graduate
 
 Based in Germany 
 
@@ -46,6 +46,10 @@ Hochschule Bonn-Rhein-Sieg (H-BRS)
 🗞️ Fake News Detector — logistic regression model with ~98% accuracy on 46,000+ articles
 
 🌡️ IoT Sensor System — ESP32 + DHT11 for live temperature and humidity monitoring
+
+# 🚧 Currently Working On
+
+- Developing an open-source drone platform
 
 
 ## 📫 Contact
