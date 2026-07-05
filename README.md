@@ -47,7 +47,7 @@ Hochschule Bonn-Rhein-Sieg (H-BRS)
 
 🌡️ IoT Sensor System — ESP32 + DHT11 for live temperature and humidity monitoring
 
-# 🚧 Currently Working On
+### 🚧 Currently Working On
 
 - Developing an open-source drone platform
 
