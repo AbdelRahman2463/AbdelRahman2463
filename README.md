@@ -39,7 +39,7 @@ Hochschule Bonn-Rhein-Sieg (H-BRS)
 
 ## 🚀 A few things I've built
 
-🧩 3D Surface Reconstruction — Developed a Python-based system to convert point cloud data collected by CNC laser sensors into smooth 3D surface models using surface reconstruction algorithms.
+🧩 3D Surface Reconstruction — Developed a Python-based system to convert point cloud data collected by CNC laser sensors into smooth 3D surface models using          surface reconstruction algorithms.
 
 🕶️ AI Translator Glasses — real-time speech recognition and translation using Raspberry Pi + Python, ~90% accuracy
 
