@@ -35,22 +35,23 @@ Hochschule Bonn-Rhein-Sieg (H-BRS)
 
 - Internship at InMachines Ingrassia (Germany)
 - Internship at IDCentriq (Jordan)
-- Data Entry / Office Assistant (Part-Time) at mode service b.v. & co. ko (Bonn, Germany)
+- Data Entry / Office Assistant (Part-Time) at Mode Service B.v. & co. ko (Bonn, Germany)
 
 ## 🚀 A few things I've built
 
-🔩 Mini-CNC Machines — main project during my embedded systems internship; involved designing, building, and programming the machines from scratch
+🧩 3D Surface Reconstruction — Developed a Python-based system to convert point cloud data collected by CNC laser sensors into smooth 3D surface models using surface reconstruction algorithms.
 
 🕶️ AI Translator Glasses — real-time speech recognition and translation using Raspberry Pi + Python, ~90% accuracy
 
-🗞️ Fake News Detector — logistic regression model with ~98% accuracy on 46,000+ articles
+🗞️ Fake News Detector — logistic regression model with ~98% accuracy on 44,000+ articles
 
-🌡️ IoT Sensor System — ESP32 + DHT11 for live temperature and humidity monitoring
+🤖 Android Robotics Controller — Developed an Android application for robot control and integrated an autonomous object-tracking mode.
+
 
 ### 🚧 Currently Working On
 
 - Developing an open-source drone platform
-
+- 3D Surface Reconstruction project 
 
 ## 📫 Contact
 
